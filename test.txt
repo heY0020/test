@@ -1,9 +1,59 @@
 changed test here. 
 This text is for Unstaged cases check in git.
 
+Now this is for git rebase.
+
+rebase bolta hai , jis branch ko dusre k upar reapply karna hai , tum uske upar khade ho 
+
+main 
+feature 
+
+me chhaht hu feature k commits , mere main pe replay karna hai 
+
+*fetaure - git rebase main
+ 
+
 This is a another text .
 
 from track1 branch. playing the role as kind of main.
+Now this is for git rebase.
+
+
+ye track1.2 se commit kr rha hu.
+rebase bolta hai , jis branch ko dusre k upar reapply karna hai , tum uske upar khade ho 
+
+main 
+feature 
+
+me chhaht feature k commits , mere main pe replay karna hai 
+
+*fetaure - git rebase main
+ 
+
+
+
+
+ // ebar ei je chnage eta - git revert check korar jonno 
+ Eta notun line - ami vabchi ei line tai bug create korbe in future.. 
+
+
+
+
+ // ebar ei je chnage eta - git revert check korar jonno 
+ Eta notun line - ami vabchi ei line tai bug create korbe in future.. 
+
 
 
 Squash korar branch ar text..
+
+Now this is for git rebase.
+
+rebase bolta hai , jis branch ko dusre k upar reapply karna hai , tum uske upar khade ho 
+
+main 
+feature 
+
+me chhaht feature k commits , mere main pe replay karna hai 
+
+*fetaure - git rebase main
+ 
