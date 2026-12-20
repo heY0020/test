@@ -1,1 +1,2 @@
 changed test here. 
+This text is for Unstaged cases check in git.
