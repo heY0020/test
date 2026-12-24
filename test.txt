@@ -29,3 +29,9 @@ me chhaht feature k commits , mere main pe replay karna hai
 
 *fetaure - git rebase main
  
+
+
+
+
+ // ebar ei je chnage eta - git revert check korar jonno 
+ Eta notun line - ami vabchi ei line tai bug create korbe in future.. 
