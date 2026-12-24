@@ -8,7 +8,7 @@ rebase bolta hai , jis branch ko dusre k upar reapply karna hai , tum uske upar 
 main 
 feature 
 
-me chhaht feature k commits , mere main pe replay karna hai 
+me chhaht hu feature k commits , mere main pe replay karna hai 
 
 *fetaure - git rebase main
  
