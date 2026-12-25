@@ -4,3 +4,6 @@ This text is for Unstaged cases check in git.
 This is a another text .
 
 from track1 branch. playing the role as kind of main.
+
+
+Squash korar branch ar text..
